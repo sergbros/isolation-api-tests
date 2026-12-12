@@ -1,0 +1,20 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","28","[gRPC][Postgres] Filter by card id. In progress purchase operation","tests.suites.grpc","Sat Dec 12 16:22:21 UTC 2026","passed","Sat Dec 12 16:22:21 UTC 2026","TestOperationsGRPC","test_operations","",""
+"","12","[HTTP][Postgres] Filter by card id. In progress purchase operation","tests.suites.http","Sat Dec 12 16:22:22 UTC 2026","passed","Sat Dec 12 16:22:22 UTC 2026","TestOperationsHTTP","test_operations","",""
+"","514","[HTTP][Kafka] Operation events. Completed purchase operation","tests.suites.http","Sat Dec 12 16:22:22 UTC 2026","passed","Sat Dec 12 16:22:22 UTC 2026","TestOperationsHTTP","test_operations","",""
+"
+Сценарий:
+Пользователь с активным кредитным счётом
+запрашивает агрегированные данные через gateway-service.
+
+Управляющая переменная теста — сценарий.
+Все данные внешнего мира выбираются через него.
+","114","[HTTP] Get user details. User with active credit card account","tests.suites.http","Sat Dec 12 16:22:21 UTC 2026","passed","Sat Dec 12 16:22:21 UTC 2026","TestGatewayHTTP","test_gateway","",""
+"","556","[gRPC][Kafka] Operation events. In progress purchase operation","tests.suites.grpc","Sat Dec 12 16:22:20 UTC 2026","passed","Sat Dec 12 16:22:20 UTC 2026","TestOperationsGRPC","test_operations","",""
+"","10","[gRPC][Postgres] Filter by account id. Completed purchase operation","tests.suites.grpc","Sat Dec 12 16:22:21 UTC 2026","passed","Sat Dec 12 16:22:21 UTC 2026","TestOperationsGRPC","test_operations","",""
+"","24","[gRPC] Get account details. User with active debit card account","tests.suites.grpc","Sat Dec 12 16:22:20 UTC 2026","passed","Sat Dec 12 16:22:20 UTC 2026","TestGatewayGRPC","test_gateway","",""
+"","49","[HTTP] Get account details. User with active debit card account","tests.suites.http","Sat Dec 12 16:22:21 UTC 2026","passed","Sat Dec 12 16:22:21 UTC 2026","TestGatewayHTTP","test_gateway","",""
+"","565","[HTTP][Kafka] Operation events. In progress purchase operation","tests.suites.http","Sat Dec 12 16:22:21 UTC 2026","passed","Sat Dec 12 16:22:22 UTC 2026","TestOperationsHTTP","test_operations","",""
+"","10","[HTTP][Postgres] Filter by account id. Completed purchase operation","tests.suites.http","Sat Dec 12 16:22:22 UTC 2026","passed","Sat Dec 12 16:22:22 UTC 2026","TestOperationsHTTP","test_operations","",""
+"","30","[gRPC] Get user details. User with active credit card account","tests.suites.grpc","Sat Dec 12 16:22:20 UTC 2026","passed","Sat Dec 12 16:22:20 UTC 2026","TestGatewayGRPC","test_gateway","",""
+"","513","[gRPC][Kafka] Operation events. Completed purchase operation","tests.suites.grpc","Sat Dec 12 16:22:20 UTC 2026","passed","Sat Dec 12 16:22:21 UTC 2026","TestOperationsGRPC","test_operations","",""

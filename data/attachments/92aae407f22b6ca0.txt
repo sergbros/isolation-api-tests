@@ -1,0 +1,28 @@
+INFO     sqlalchemy.engine.Engine:base.py:1868 select pg_catalog.version()
+INFO     sqlalchemy.engine.Engine:base.py:1927 [raw sql] {}
+INFO     sqlalchemy.engine.Engine:base.py:1868 select current_schema()
+INFO     sqlalchemy.engine.Engine:base.py:1927 [raw sql] {}
+INFO     sqlalchemy.engine.Engine:base.py:1868 show standard_conforming_strings
+INFO     sqlalchemy.engine.Engine:base.py:1927 [raw sql] {}
+INFO     sqlalchemy.engine.Engine:base.py:2698 BEGIN (implicit)
+INFO     sqlalchemy.engine.Engine:base.py:1868 INSERT INTO operations (id, type, status, amount, user_id, card_id, account_id, category, created_at) VALUES (%(id)s::UUID, %(type)s::VARCHAR, %(status)s::VARCHAR, %(amount)s, %(user_id)s::UUID, %(card_id)s::UUID, %(account_id)s::UUID, %(category)s::VARCHAR, %(created_at)s::TIMESTAMP WITHOUT TIME ZONE)
+INFO     sqlalchemy.engine.Engine:base.py:1927 [generated in 0.00018s] {'id': UUID('14a8a5d8-16bc-4901-98a5-24633491e275'), 'type': <OperationTestType.PURCHASE: 'PURCHASE'>, 'status': <OperationTestStatus.IN_PROGRESS: 'IN_PROGRESS'>, 'amount': 400.82, 'user_id': UUID('9e95927a-11bc-48bb-aa18-41849c78ed52'), 'card_id': UUID('edacccb1-4234-42f1-b2ab-f871bf56d26f'), 'account_id': UUID('519d9ad9-cc0a-420d-985e-4da97ffb25a9'), 'category': 'gas', 'created_at': datetime.datetime(2001, 1, 19, 16, 29, 14, 771854)}
+INFO     sqlalchemy.engine.Engine:base.py:1868 SELECT operations.id, operations.type, operations.status, operations.amount, operations.user_id, operations.card_id, operations.account_id, operations.category, operations.created_at 
+FROM operations 
+WHERE operations.id = %(pk_1)s::UUID
+INFO     sqlalchemy.engine.Engine:base.py:1927 [generated in 0.00015s] {'pk_1': UUID('14a8a5d8-16bc-4901-98a5-24633491e275')}
+INFO     sqlalchemy.engine.Engine:base.py:2704 COMMIT
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:54 REQUEST: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_GRPC_TEST_CLIENT:logger_interceptor.py:65 RESPONSE: /contracts.services.operations.OperationsService/GetOperations
+INFO     OPERATIONS_ASSERTIONS:operations.py:80 Check get operations response from models
+INFO     BASE_ASSERTIONS:base.py:27 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:50 Check operation from model
+INFO     BASE_ASSERTIONS:base.py:27 Check that "id" equals to 14a8a5d8-16bc-4901-98a5-24633491e275
+INFO     BASE_ASSERTIONS:base.py:27 Check that "type" equals to 4
+INFO     BASE_ASSERTIONS:base.py:27 Check that "status" equals to 1
+INFO     BASE_ASSERTIONS:base.py:27 Check that "amount" equals to 400.82
+INFO     BASE_ASSERTIONS:base.py:27 Check that "user_id" equals to 9e95927a-11bc-48bb-aa18-41849c78ed52
+INFO     BASE_ASSERTIONS:base.py:27 Check that "card_id" equals to edacccb1-4234-42f1-b2ab-f871bf56d26f
+INFO     BASE_ASSERTIONS:base.py:27 Check that "category" equals to gas
+INFO     BASE_ASSERTIONS:base.py:27 Check that "created_at" equals to 2001-01-19 16:29:14
+INFO     BASE_ASSERTIONS:base.py:27 Check that "account_id" equals to 519d9ad9-cc0a-420d-985e-4da97ffb25a9

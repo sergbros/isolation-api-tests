@@ -1,0 +1,22 @@
+INFO     sqlalchemy.engine.Engine:base.py:2698 BEGIN (implicit)
+INFO     sqlalchemy.engine.Engine:base.py:1868 INSERT INTO operations (id, type, status, amount, user_id, card_id, account_id, category, created_at) VALUES (%(id)s::UUID, %(type)s::VARCHAR, %(status)s::VARCHAR, %(amount)s, %(user_id)s::UUID, %(card_id)s::UUID, %(account_id)s::UUID, %(category)s::VARCHAR, %(created_at)s::TIMESTAMP WITHOUT TIME ZONE)
+INFO     sqlalchemy.engine.Engine:base.py:1927 [cached since 1.357s ago] {'id': UUID('c26c9e2e-a8ac-459d-9044-763b4b0bf216'), 'type': <OperationTestType.PURCHASE: 'PURCHASE'>, 'status': <OperationTestStatus.COMPLETED: 'COMPLETED'>, 'amount': 743.43, 'user_id': UUID('47be9a8a-4108-4f09-a7b8-a4bb604fbe49'), 'card_id': UUID('3a17215e-4a58-41b2-9c3a-04c6b422e599'), 'account_id': UUID('93cbe04f-200c-4d95-9d96-886474e851ab'), 'category': 'mobile', 'created_at': datetime.datetime(2000, 11, 14, 5, 0, 1, 583743)}
+INFO     sqlalchemy.engine.Engine:base.py:1868 SELECT operations.id, operations.type, operations.status, operations.amount, operations.user_id, operations.card_id, operations.account_id, operations.category, operations.created_at 
+FROM operations 
+WHERE operations.id = %(pk_1)s::UUID
+INFO     sqlalchemy.engine.Engine:base.py:1927 [cached since 1.356s ago] {'pk_1': UUID('c26c9e2e-a8ac-459d-9044-763b4b0bf216')}
+INFO     sqlalchemy.engine.Engine:base.py:2704 COMMIT
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:35 GET http://127.0.0.1:8002/api/v1/operations?userId=47be9a8a-4108-4f09-a7b8-a4bb604fbe49&accountId=93cbe04f-200c-4d95-9d96-886474e851ab - Waiting for response
+INFO     OPERATIONS_HTTP_TEST_CLIENT:logger_event_hook.py:45 GET http://127.0.0.1:8002/api/v1/operations?userId=47be9a8a-4108-4f09-a7b8-a4bb604fbe49&accountId=93cbe04f-200c-4d95-9d96-886474e851ab - Status 200
+INFO     OPERATIONS_ASSERTIONS:operations.py:78 Check get operations response from models
+INFO     BASE_ASSERTIONS:base.py:27 Check that "operations count" equals to 1
+INFO     OPERATIONS_ASSERTIONS:operations.py:43 Check operation from model
+INFO     BASE_ASSERTIONS:base.py:27 Check that "id" equals to c26c9e2e-a8ac-459d-9044-763b4b0bf216
+INFO     BASE_ASSERTIONS:base.py:27 Check that "type" equals to PURCHASE
+INFO     BASE_ASSERTIONS:base.py:27 Check that "status" equals to COMPLETED
+INFO     BASE_ASSERTIONS:base.py:27 Check that "amount" equals to 743.43
+INFO     BASE_ASSERTIONS:base.py:27 Check that "user_id" equals to 47be9a8a-4108-4f09-a7b8-a4bb604fbe49
+INFO     BASE_ASSERTIONS:base.py:27 Check that "card_id" equals to 3a17215e-4a58-41b2-9c3a-04c6b422e599
+INFO     BASE_ASSERTIONS:base.py:27 Check that "category" equals to mobile
+INFO     BASE_ASSERTIONS:base.py:27 Check that "created_at" equals to 2000-11-14 05:00:01.583743
+INFO     BASE_ASSERTIONS:base.py:27 Check that "account_id" equals to 93cbe04f-200c-4d95-9d96-886474e851ab

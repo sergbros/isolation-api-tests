@@ -18,6 +18,7 @@ pytest==9.2.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
 psycopg2-binary==2.9.13
+psycopg[binary]==3.3.10
 SQLAlchemy==2.1.10
 sqlalchemy[asyncio]==2.1.10 # иначе async-слой поднимет greenlet неявно, но явно уже есть
 uvicorn==0.54.0
